@@ -14,7 +14,7 @@ Strong software engineering foundation with a focus on automation, reliability, 
 
 ## Professional Resume
 
-[View Resume (PDF)](https://github.com/laki/resume/blob/main/Greg_Lakomy_Resume.pdf) | [Download Resume (PDF)](https://raw.githubusercontent.com/laki/resume/main/Greg_Lakomy_Resume.pdf)
+[Read Online (Markdown)](https://github.com/laki/resume/blob/main/RESUME.md) | [View PDF](https://github.com/laki/resume/blob/main/Greg_Lakomy_Resume.pdf) | [Download PDF](https://raw.githubusercontent.com/laki/resume/main/Greg_Lakomy_Resume.pdf)
 
 ## Technical Expertise
 
